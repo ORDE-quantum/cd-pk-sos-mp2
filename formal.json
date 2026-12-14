@@ -3,5 +3,5 @@
   "memory": "O(N^4)",
   "variable": "N = number of atomic-orbital basis functions",
   "scope": "Whole-solver bound from dense four-index twoBody input to final electronic energy. Cython-accelerated Schwarz screening (D_pq*max(D) > 1e-24) and pivoted Cholesky yield at most M <= 4N auxiliary factors (O(N^4) worst-case time, O(N^4) dense input storage). RHF uses at most 96 DIIS cycles with O(K_sig^2) (when K_sig <= 16N) or O(M*K_sig*N_occ + M*N^2*N_occ) <= O(N^4) Fock builds. Sparse half-transformation costs O(M*K_sig*N_occ + M*N_occ*N*N_vir) <= O(N^4). Active space has fixed size <= (4o, 4v) with CASCI(3+3) seed and 3 Residual-Contracted Krylov steps (O(1) CI cost). Minimax Laplace DF-SOS-MP2 uses fixed Q <= 12 quadrature points with O(M^2 N^2) <= O(N^4) dsyrk contractions.",
-  "source": "https://github.com/ORDE-quantum/cd-pk-sos-mp2"
+  "source": "https://nibcue.com/nc.2612.00009"
 }
